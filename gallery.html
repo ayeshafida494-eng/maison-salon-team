@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Salon | Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        header {
+            background: #171717;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .gallery h3 {
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Maison Salon</h1>
+        <p>Our Beauty Gallery</p>
+    </header>
+
+    <main>
+        <h2>Our Gallery</h2>
+
+        <div class="gallery">
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600" alt="Hair Styling">
+                <h3>Hair Styling</h3>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600" alt="Bridal Makeup">
+                <h3>Bridal Makeup</h3>
+            </div>
+
+            <div>
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600" alt="Salon Interior">
+                <h3>Salon Interior</h3>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
